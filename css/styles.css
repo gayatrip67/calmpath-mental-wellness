@@ -1,0 +1,137 @@
+:root{
+  --bg-1: linear-gradient(180deg,#f7f9ff 0%, #ffffff 40%);
+  --card-bg: rgba(255,255,255,0.8);
+  --muted: #6b7280;
+  --accent: #5b6cff;
+  --accent-2: #7b8bff;
+  --glass: rgba(255,255,255,0.6);
+  --shadow: 0 6px 20px rgba(21,32,80,0.08);
+  --radius: 12px;
+  --max-width: 1100px;
+  color-scheme: light;
+}
+
+:root.dark{
+  --bg-1: linear-gradient(180deg,#0f1724 0%, #071026 60%);
+  --card-bg: rgba(12,16,24,0.6);
+  --glass: rgba(255,255,255,0.03);
+  --muted: #9aa4bf;
+  --accent: #8ea0ff;
+  --accent-2: #7b8bff;
+  --shadow: 0 10px 30px rgba(2,6,23,0.6);
+  color-scheme: dark;
+}
+
+/* Variant: serene */
+:root.theme-serene{
+  --accent: #2d9cdb;
+  --accent-2: #56ccf2;
+  --card-bg: rgba(245,252,255,0.85);
+}
+
+/* Variant: sunset */
+:root.theme-sunset{
+  --accent: #ff7a59;
+  --accent-2: #ffb085;
+  --card-bg: rgba(255,247,240,0.9);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg-1);
+  color: #0b1220;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+  padding-bottom:60px;
+}
+
+.container{max-width:var(--max-width);margin:0 auto;padding:40px 20px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:40;backdrop-filter: blur(6px);background:transparent}
+.header-grid{display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;font-weight:600}
+.brand span{font-family:"Playfair Display", serif;font-size:1.1rem;letter-spacing:0.2px}
+.main-nav{display:flex;gap:16px;align-items:center}
+.main-nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px}
+.main-nav a.nav-cta{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;padding:8px 12px}
+.btn{border:1px solid transparent;padding:10px 14px;border-radius:10px;background:transparent;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{transform:translateY(-2px);transition:transform .18s ease}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;border:0}
+.btn.ghost{border:1px solid rgba(0,0,0,0.06);background:var(--glass);color:var(--muted)}
+.btn.small{padding:8px 10px;border-radius:8px;font-size:.92rem}
+.mode-toggle{background:transparent;border:0;font-size:18px;padding:8px 10px}
+
+/* hero */
+.hero{padding:60px 0 30px}
+.hero-grid{display:grid;grid-template-columns:1fr 400px;gap:28px;align-items:center}
+.hero-left h1{font-family:"Playfair Display", serif;font-size:2.4rem;margin:0 0 12px}
+.lead{color:var(--muted);margin:0 0 18px;font-size:1.05rem}
+.trust{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.badges{display:flex;gap:8px;margin-top:6px}
+.badge{background:rgba(91,108,255,0.08);color:var(--accent);padding:6px 8px;border-radius:8px;font-size:0.85rem}
+
+.hero-right .intro-card{padding:18px;border-radius:14px;background:var(--card-bg);box-shadow:var(--shadow)}
+.intro-top h3{margin:.2rem 0}
+.profile{display:flex;gap:12px;align-items:center;margin:14px 0}
+.avatar{width:56px;height:56px;border-radius:10px;object-fit:cover}
+.features{list-style:none;padding:0;margin:0 0 14px;color:var(--muted)}
+.card-actions{display:flex;gap:8px}
+
+/* sections */
+.section-title{font-family:"Playfair Display", serif;font-size:1.4rem;margin:0 0 6px}
+.section-sub{color:var(--muted);margin:0 0 20px}
+.cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service-card{background:var(--card-bg);padding:20px;border-radius:12px;box-shadow:var(--shadow)}
+.about-grid{display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:start}
+.quote-card{padding:20px;background:var(--card-bg);border-radius:12px;box-shadow:var(--shadow)}
+.resource-grid{display:flex;gap:12px;flex-wrap:wrap}
+.resource{flex:1 1 200px;padding:18px;background:var(--card-bg);border-radius:12px;box-shadow:var(--shadow)}
+
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.test-card{padding:18px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:start}
+.contact-info a{color:var(--accent);text-decoration:none}
+.contact-form{background:var(--card-bg);padding:18px;border-radius:12px;box-shadow:var(--shadow)}
+.contact-form label{display:block;margin-bottom:12px}
+.contact-form input, .contact-form textarea, .contact-form select{
+  width:100%;padding:10px;border-radius:8px;border:1px solid rgba(10,10,15,0.06);background:transparent;font-size:0.96rem
+}
+.form-row{display:flex;gap:10px;align-items:center}
+
+/* footer */
+.site-footer{margin-top:40px;padding:24px 0;background:transparent}
+.footer-grid{display:flex;justify-content:space-between;align-items:center;color:var(--muted)}
+
+/* modal */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(2,6,23,0.28),rgba(2,6,23,0.6));padding:24px}
+.modal[aria-hidden="false"]{display:flex}
+.modal-panel{width:100%;max-width:720px;background:var(--card-bg);padding:18px;border-radius:12px;position:relative;box-shadow:var(--shadow)}
+.modal-close{position:absolute;right:12px;top:10px;border:0;background:transparent;font-size:22px}
+
+/* breathing overlay */
+.breath{position:fixed;right:18px;bottom:18px;background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.7));padding:14px;border-radius:14px;display:none;align-items:center;gap:12px;box-shadow:var(--shadow)}
+.breath[aria-hidden="false"]{display:flex}
+.breath-circle{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 30% 30%, var(--accent) 0%, var(--accent-2) 60%);opacity:0.95;transition:transform 1s ease-in-out}
+.breath-controls{display:flex;flex-direction:column;align-items:flex-start}
+#breathText{font-weight:600;color:var(--muted)}
+
+/* responsive */
+@media (max-width:992px){
+  .hero-grid{grid-template-columns:1fr;gap:24px}
+  .cards-grid{grid-template-columns:1fr;grid-auto-rows:auto}
+  .test-grid{grid-template-columns:1fr;gap:12px}
+  .contact-grid{grid-template-columns:1fr;gap:18px}
+  .header-grid{gap:10px}
+}
+@media (max-width:520px){
+  .site-header .main-nav{display:none}
+  .hero-left h1{font-size:1.6rem}
+  .container{padding:24px 16px}
+}

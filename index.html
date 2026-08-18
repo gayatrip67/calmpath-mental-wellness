@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CalmPath — Mental Wellness Coaching</title>
+  <meta name="description" content="CalmPath — personalised mental wellness coaching, guided practices, and compassionate support." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"CalmPath Coaching",
+    "url":"#",
+    "description":"Personalised mental wellness coaching helping people build sustainable wellbeing habits.",
+    "logo":"images/logo.svg"
+  }
+  </script>
+</head>
+<body class="site-bg">
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="brand" href="#home" aria-label="CalmPath home">
+        <img src="images/logo.svg" alt="CalmPath logo" width="38" height="38" style="height:38px;width:38px;object-fit:contain">
+        <span>CalmPath</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+
+      <div style="display:flex;align-items:center;gap:8px">
+        <select id="variantSelect" title="Color / typography variants" aria-label="Select style variant">
+          <option value="default">Classic (Recommended)</option>
+          <option value="serene">Serene (cooler blues)</option>
+          <option value="sunset">Sunset (warm tones)</option>
+        </select>
+        <button class="btn mode-toggle" id="modeToggle" aria-pressed="false" title="Toggle light/dark">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>Find calm. Build resilience. Thrive.</h1>
+          <p class="lead">Personalised mental wellness coaching combining evidence-based tools, guided practices, and compassionate support.</p>
+          <div class="hero-actions">
+            <a class="btn primary" id="bookBtn" href="#book">Book a free consult</a>
+            <a class="btn ghost" href="#programs">Explore programs</a>
+          </div>
+
+          <div class="trust">
+            <span>Trusted by individuals &amp; teams •</span>
+            <div class="badges">
+              <span class="badge">Mindfulness</span>
+              <span class="badge">CBT-Informed</span>
+              <span class="badge">Science-backed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right" aria-hidden="false">
+          <div class="card intro-card">
+            <div class="intro-top">
+              <h3>Start with 15-min Free Consult</h3>
+              <p>Short conversation to understand goals and see if we're a fit.</p>
+            </div>
+
+            <div class="profile">
+              <img src="images/hero-1.svg" alt="Coach portrait placeholder" class="avatar">
+              <div>
+                <strong>Jordan Lee</strong>
+                <span class="muted">Certified mental wellness coach</span>
+              </div>
+            </div>
+
+            <ul class="features">
+              <li>Personalized coaching plans</li>
+              <li>Actionable tools and weekly check-ins</li>
+              <li>Breathing &amp; grounding exercises</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn small" id="startBreath">Try 1-min breathing</a>
+              <a class="btn small ghost" href="#contact">Message</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="container services">
+      <h2 class="section-title">Services</h2>
+      <p class="section-sub">Programs designed to fit into a busy life — short courses, ongoing coaching and teams support.</p>
+
+      <div class="cards-grid">
+        <article class="service-card">
+          <h3>1-on-1 Coaching</h3>
+          <p>Weekly sessions tailored to your goals: anxiety management, habit formation, stress resilience, and more.</p>
+          <ul>
+            <li>Personal plan</li>
+            <li>Homework &amp; check-ins</li>
+          </ul>
+          <a class="btn ghost" href="#book">Book consult</a>
+        </article>
+
+        <article class="service-card">
+          <h3>8-week Program</h3>
+          <p>A guided program combining mindful practice, cognitive skills, and lifestyle shifts for lasting change.</p>
+          <ul>
+            <li>Weekly modules</li>
+            <li>Community circle</li>
+          </ul>
+          <a class="btn ghost" href="#programs">Learn more</a>
+        </article>
+
+        <article class="service-card">
+          <h3>Workshops &amp; Teams</h3>
+          <p>Interactive sessions for teams focused on stress resilience, psychological safety, and wellbeing skills.</p>
+          <ul>
+            <li>Custom formats</li>
+            <li>Actionable toolkits</li>
+          </ul>
+          <a class="btn ghost" href="#contact">Enquire</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <div class="about-grid">
+        <div>
+          <h2 class="section-title">About CalmPath</h2>
+          <p class="section-sub">CalmPath blends compassionate coaching, practical exercises and measurable goals. The coaching approach draws from mindfulness, cognitive-behavioral strategies, and positive habit design.</p>
+
+          <ul class="about-list">
+            <li><strong>Evidence-informed:</strong> Approaches grounded in well-researched techniques.</li>
+            <li><strong>Practical:</strong> Tools designed for real life, not theory only.</li>
+            <li><strong>Safe &amp; confidential:</strong> A welcoming space without judgment.</li>
+          </ul>
+
+          <a class="btn primary" href="#book">Get started — free consult</a>
+        </div>
+
+        <div class="quote-card card">
+          <blockquote>
+            "Working with Jordan helped me move from reactive stress to calm clarity. The habits we practiced changed my daily life."
+          </blockquote>
+          <cite>— Alex R., marketing director</cite>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" class="container programs">
+      <h2 class="section-title">Programs &amp; Resources</h2>
+      <p class="section-sub">Short courses and guided practices to develop more sustainable wellbeing.</p>
+
+      <div class="resource-grid">
+        <div class="resource">
+          <h4>Foundations of Calm (4 weeks)</h4>
+          <p>Build daily practices and simple techniques to reduce reactivity and increase focus.</p>
+          <a class="btn small" href="#book">Join</a>
+        </div>
+        <div class="resource">
+          <h4>Stress Resilience (8 weeks)</h4>
+          <p>Deeper skills for managing persistent stress and preventing burnout.</p>
+          <a class="btn small ghost" href="#contact">Enquire</a>
+        </div>
+        <div class="resource">
+          <h4>Mindful Leadership</h4>
+          <p>For teams: build psychological safety and resilient cultures.</p>
+          <a class="btn small" href="#contact">Teams</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="container testimonials">
+      <h2 class="section-title">What people say</h2>
+
+      <div class="test-grid">
+        <figure class="test-card card">
+          <p>“Jordan’s approach is practical and humane. I learned small things that made a big difference.”</p>
+          <figcaption>— Mia K.</figcaption>
+        </figure>
+
+        <figure class="test-card card">
+          <p>“The breathing exercise alone is a game-changer before difficult conversations.”</p>
+          <figcaption>— Sam P.</figcaption>
+        </figure>
+
+        <figure class="test-card card">
+          <p>“Helpful insights, no fluff. The weekly check-ins kept me accountable.”</p>
+          <figcaption>— Rhea L.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2 class="section-title">Contact &amp; Book</h2>
+          <p class="section-sub">Book a free 15-minute consult or send a message about programs and workshops.</p>
+
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:hello@calmpath.example">hello@calmpath.example</a></li>
+            <li><strong>Phone:</strong> <a href="tel:+1234567890">+1 (234) 567-890</a></li>
+            <li><strong>Format:</strong> Online video / phone / in-person (by arrangement)</li>
+          </ul>
+
+          <div class="social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">LI</a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form" action="/.netlify/functions/sendForm" method="POST" novalidate>
+          <label>
+            <span>Your name</span>
+            <input name="name" type="text" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input name="email" type="email" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+
+          <div class="form-row">
+            <button type="submit" class="btn primary">Send message</button>
+            <button type="button" class="btn ghost" id="clearForm">Clear</button>
+          </div>
+
+          <small class="muted">This site includes a Netlify function to accept messages. Configure SENDGRID_API_KEY to enable email delivery.</small>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>CalmPath</strong>
+          <p class="muted">Guiding sustainable wellbeing since 2023</p>
+        </div>
+        <div class="footer-links">
+          <a href="#privacy">Privacy</a>
+          <a href="#terms">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Booking Modal with Calendly inline placeholder -->
+    <div class="modal" id="bookModal" role="dialog" aria-hidden="true" aria-labelledby="bookTitle">
+      <div class="modal-panel" role="document">
+        <button class="modal-close" id="closeModal" aria-label="Close booking dialog">&times;</button>
+        <h3 id="bookTitle">Free 15-min consultation</h3>
+        <p>Pick a time that works for you. Use the Calendly embed if configured, or submit the request form and we'll follow up.</p>
+
+        <div style="display:flex;gap:10px;margin-bottom:12px;align-items:center">
+          <button class="btn small primary" id="loadCalendly">Load Calendly</button>
+          <a class="btn small ghost" href="#contact">Use contact form</a>
+        </div>
+
+        <!-- Calendly inline widget container (fill data-calendly-url in README or via attribute) -->
+        <div id="calendlyContainer" style="min-height:380px;display:none;border-radius:8px;overflow:hidden;background:rgba(250,250,250,0.96);box-shadow:var(--shadow)"></div>
+
+        <!-- Fallback booking form (demo) -->
+        <form id="bookingForm" class="stack" novalidate>
+          <label>
+            <span>Name</span>
+            <input name="name" type="text" required>
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input name="email" type="email" required>
+          </label>
+
+          <label>
+            <span>Preferred timezone</span>
+            <select name="tz">
+              <option>Auto-detect</option>
+              <option>UTC-8 (PST)</option>
+              <option>UTC (GMT)</option>
+              <option>UTC+5:30 (IST)</option>
+            </select>
+          </label>
+
+          <div class="form-row">
+            <button class="btn primary" type="submit">Request consult</button>
+            <button class="btn ghost" type="button" id="cancelBooking">Cancel</button>
+          </div>
+
+          <small class="muted">If you have a Calendly link, click "Load Calendly" above to embed scheduling directly.</small>
+        </form>
+      </div>
+    </div>
+
+    <!-- Mini breathing overlay -->
+    <div id="breathOverlay" class="breath" aria-hidden="true">
+      <div class="breath-circle" id="breathCircle" aria-hidden="true"></div>
+      <div class="breath-controls">
+        <div id="breathText">Inhale</div>
+        <button class="btn small ghost" id="stopBreath">Stop</button>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
